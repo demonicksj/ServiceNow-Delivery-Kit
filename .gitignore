@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+harness/evals/runs/
+.superpowers/
+# built locally from your own Now Create notes; never commit
+/knowledge/
+/skeletons/
+/index.json

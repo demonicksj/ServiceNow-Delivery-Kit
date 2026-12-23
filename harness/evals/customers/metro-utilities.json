@@ -1,0 +1,24 @@
+{
+  "customer": "Metro Utilities Cooperative",
+  "industry": "Utilities",
+  "project": "Service Management and Discovery Rollout",
+  "products": ["Change Management", "Release Management", "CMDB", "Discovery", "Service Catalog and Request Management"],
+  "phases": ["Get started", "Initiate", "Plan", "Execute", "Deliver", "Close"],
+  "workstreams_in": ["Project and program management", "Architecture and technical governance", "Design, build and unit test", "Testing", "Support"],
+  "workstreams_out": ["Value management and analytics"],
+  "delivery_model": "co-delivery",
+  "sow_path": null,
+  "instance": "metroutilities-dev",
+  "release": "Zurich",
+  "start_date": "2027-05-03",
+  "phase_dates": {"Get started": "2027-05-03", "Initiate": "2027-05-24", "Plan": "2027-06-28", "Execute": "2027-08-16", "Deliver": "2027-12-06", "Close": "2028-01-17"},
+  "team": [
+    {"name": "Robin Castellan", "side": "delivery", "roles": ["Project Manager", "Change Enablement Lead"]},
+    {"name": "Alex Moreau", "side": "delivery", "roles": ["Platform Architect", "Developer"]},
+    {"name": "Skyler Dunn", "side": "delivery", "roles": ["Business Process Analyst", "Test Manager"]},
+    {"name": "Harper Voss", "side": "customer", "roles": ["Business Sponsor", "Program Manager"]},
+    {"name": "Drew Almeida", "side": "customer", "roles": ["Product Owner", "Process Owner"]},
+    {"name": "Quinn Ibarra", "side": "customer", "roles": ["Platform Owner", "System Administrator", "Security Architect", "Communications Lead"]}
+  ],
+  "language": "en"
+}

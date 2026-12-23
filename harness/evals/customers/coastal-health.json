@@ -1,0 +1,24 @@
+{
+  "customer": "Coastal Health Partners",
+  "industry": "Healthcare",
+  "project": "Incident and Knowledge Foundation",
+  "products": ["Incident Management", "Knowledge Management"],
+  "phases": ["Initiate", "Plan", "Execute"],
+  "workstreams_in": ["Project and program management", "Design, build and unit test", "Testing"],
+  "workstreams_out": ["Value management and analytics", "Organizational change management"],
+  "delivery_model": "partner-led",
+  "sow_path": "contracts/coastal-health-sow-v1.pdf",
+  "instance": "coastalhealth-dev",
+  "release": "Yokohama",
+  "start_date": "2027-01-11",
+  "phase_dates": {"Initiate": "2027-01-11", "Plan": "2027-02-08", "Execute": "2027-03-15"},
+  "team": [
+    {"name": "Dana Whitfield", "side": "delivery", "roles": ["Project Manager", "Business Process Analyst"]},
+    {"name": "Sam Okafor", "side": "delivery", "roles": ["Platform Architect", "Developer"]},
+    {"name": "Priya Raman", "side": "delivery", "roles": ["Test Manager", "Tester"]},
+    {"name": "Elliot Mercer", "side": "customer", "roles": ["Business Sponsor", "Program Manager"]},
+    {"name": "Noor Haddad", "side": "customer", "roles": ["Product Owner", "Process Owner", "Business Process Lead"]},
+    {"name": "Jamie Cho", "side": "customer", "roles": ["Platform Owner", "System Administrator"]}
+  ],
+  "language": "en"
+}

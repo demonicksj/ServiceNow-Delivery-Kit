@@ -1,0 +1,24 @@
+{
+  "customer": "Northwind Bank",
+  "industry": "Banking",
+  "project": "ITSM Modernization",
+  "products": ["Incident Management", "Problem Management", "Change Management", "Knowledge Management", "Service Catalog and Request Management", "CMDB"],
+  "phases": ["Initiate", "Plan", "Execute", "Deliver"],
+  "workstreams_in": ["Project and program management", "Architecture and technical governance", "Design, build and unit test", "Testing", "Organizational change management", "Support"],
+  "workstreams_out": ["Value management and analytics"],
+  "delivery_model": "co-delivery",
+  "sow_path": null,
+  "instance": "northwind-dev",
+  "release": "Zurich",
+  "start_date": "2027-02-01",
+  "phase_dates": {"Initiate": "2027-02-01", "Plan": "2027-03-01", "Execute": "2027-04-12", "Deliver": "2027-09-20"},
+  "team": [
+    {"name": "Avery Stone", "side": "delivery", "roles": ["Project Manager", "Change Enablement Lead"]},
+    {"name": "Jordan Reyes", "side": "delivery", "roles": ["Platform Architect", "Developer"]},
+    {"name": "Casey Lin", "side": "delivery", "roles": ["Business Process Analyst", "Tester", "Test Manager"]},
+    {"name": "Morgan Hale", "side": "customer", "roles": ["Business Sponsor", "Program Manager"]},
+    {"name": "Riley Brooks", "side": "customer", "roles": ["Product Owner", "Process Owner", "Business Process Lead"]},
+    {"name": "Taylor Quinn", "side": "customer", "roles": ["Platform Owner", "System Administrator", "Project Manager", "Communications Lead"]}
+  ],
+  "language": "en"
+}
